@@ -1,0 +1,20 @@
+{
+  "name": "Panchang+",
+  "short_name": "Panchang+",
+  "description": "Panchang, Muhurat, festivals, and spiritual routines for your city.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF8E7",
+  "theme_color": "#FF9933",
+  "categories": ["lifestyle", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/om.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
